@@ -151,5 +151,5 @@ To present a professional portfolio, capture screenshots of the following pages 
 
 ## 👤 Author
 
-* **Your Name** - *ML Engineer & Full Stack Developer*
-* [LinkedIn](https://linkedin.com/in/yourusername) | [GitHub](https://github.com/yourusername)
+* **KESA RIKIN** - *ML Engineer & Full Stack Developer*
+  
